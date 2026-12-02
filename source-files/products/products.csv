@@ -1,0 +1,21 @@
+﻿product_id,product_name,category,unit_price,stock_quantity
+PROD001,Product 1,Furniture,336.5,13
+PROD002,Product 2,Clothing,474.0,16
+PROD003,Product 3,Books,611.5,19
+PROD004,Product 4,Groceries,749.0,22
+PROD005,Product 5,Electronics,886.5,25
+PROD006,Product 6,Furniture,1024.0,28
+PROD007,Product 7,Clothing,1161.5,31
+PROD008,Product 8,Books,1299.0,34
+PROD009,Product 9,Groceries,1436.5,37
+PROD010,Product 10,Electronics,1574.0,40
+PROD011,Product 11,Furniture,1711.5,43
+PROD012,Product 12,Clothing,1849.0,46
+PROD013,Product 13,Books,1986.5,49
+PROD014,Product 14,Groceries,2124.0,52
+PROD015,Product 15,Electronics,2261.5,55
+PROD016,Product 16,Furniture,2399.0,58
+PROD017,Product 17,Clothing,2536.5,61
+PROD018,Product 18,Books,2674.0,64
+PROD019,Product 19,Groceries,2811.5,67
+PROD020,Product 20,Electronics,2949.0,70
