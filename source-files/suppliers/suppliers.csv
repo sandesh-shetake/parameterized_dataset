@@ -1,0 +1,21 @@
+﻿supplier_id,supplier_name,contact_email,city,supplier_code
+SUP001,Supplier 1,supplier1@example.com,Mumbai,GST00001MH
+SUP002,Supplier 2,supplier2@example.com,Delhi,GST00002MH
+SUP003,Supplier 3,supplier3@example.com,Bengaluru,GST00003MH
+SUP004,Supplier 4,supplier4@example.com,Pune,GST00004MH
+SUP005,Supplier 5,supplier5@example.com,Mumbai,GST00005MH
+SUP006,Supplier 6,supplier6@example.com,Delhi,GST00006MH
+SUP007,Supplier 7,supplier7@example.com,Bengaluru,GST00007MH
+SUP008,Supplier 8,supplier8@example.com,Pune,GST00008MH
+SUP009,Supplier 9,supplier9@example.com,Mumbai,GST00009MH
+SUP010,Supplier 10,supplier10@example.com,Delhi,GST00010MH
+SUP011,Supplier 11,supplier11@example.com,Bengaluru,GST00011MH
+SUP012,Supplier 12,supplier12@example.com,Pune,GST00012MH
+SUP013,Supplier 13,supplier13@example.com,Mumbai,GST00013MH
+SUP014,Supplier 14,supplier14@example.com,Delhi,GST00014MH
+SUP015,Supplier 15,supplier15@example.com,Bengaluru,GST00015MH
+SUP016,Supplier 16,supplier16@example.com,Pune,GST00016MH
+SUP017,Supplier 17,supplier17@example.com,Mumbai,GST00017MH
+SUP018,Supplier 18,supplier18@example.com,Delhi,GST00018MH
+SUP019,Supplier 19,supplier19@example.com,Bengaluru,GST00019MH
+SUP020,Supplier 20,supplier20@example.com,Pune,GST00020MH
