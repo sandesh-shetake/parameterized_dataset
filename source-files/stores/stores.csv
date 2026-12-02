@@ -1,0 +1,21 @@
+﻿store_id,store_name,city,postal_code,floor_area_sqft
+STORE001,Store 1,Mumbai,MH-101,525
+STORE002,Store 2,Nashik,MH-102,550
+STORE003,Store 3,Nagpur,MH-103,575
+STORE004,Store 4,Lonavala,MH-104,600
+STORE005,Store 5,Pune,MH-105,625
+STORE006,Store 6,Mumbai,MH-106,650
+STORE007,Store 7,Nashik,MH-107,675
+STORE008,Store 8,Nagpur,MH-108,700
+STORE009,Store 9,Lonavala,MH-109,725
+STORE010,Store 10,Pune,MH-110,750
+STORE011,Store 11,Mumbai,MH-111,775
+STORE012,Store 12,Nashik,MH-112,800
+STORE013,Store 13,Nagpur,MH-113,825
+STORE014,Store 14,Lonavala,MH-114,850
+STORE015,Store 15,Pune,MH-115,875
+STORE016,Store 16,Mumbai,MH-116,900
+STORE017,Store 17,Nashik,MH-117,925
+STORE018,Store 18,Nagpur,MH-118,950
+STORE019,Store 19,Lonavala,MH-119,975
+STORE020,Store 20,Pune,MH-120,1000
